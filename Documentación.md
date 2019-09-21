@@ -86,6 +86,7 @@ Se debe desarrollar una aplicación en el lenguaje C++ para poder visualizar pos
 * Mostrar el uso de memoria en la interfaz
 
 ## Diagrama de clases
+![](https://github.com/paola0298/TecFlix/blob/master/Screenshot%20from%202019-09-21%2000-02-13.png)
 
 ## Descripción de las estructuras de datos desarrollados
 Para este proyecto no se desarrolló ninguna estructura de datos
